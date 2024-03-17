@@ -1,0 +1,3 @@
+En aquesta pràctica hem modificat el index per a que utilitzi el JQuery. Posteriorment hem donat un estil al joc creant un nou css anomenat game.css y també hem donat estil al menú del joc. 
+Tambñe hem fet unes millores com fer que les cartes es mostrin abans de començar la partida i que carregui les opcions guardades. Jo el que he fet es que com més sigui la dificultat, resti més punts i que mostri menys temps les cartes al començament de la partida.
+Ara tenim un joc jugable per millorar les nostres capacitats visuals.
